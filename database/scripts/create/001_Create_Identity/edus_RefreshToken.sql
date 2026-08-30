@@ -3,7 +3,7 @@ GO
 
 /*
 =========================================================================================================
-   Module      : UserRole (edus_RefreshToken.sql)
+   Module      : Refresh Token (edus_RefreshToken.sql)
    -----------------------------------------------
    Copyright   : Copyright EDUS Co.,Ltd. 2026 All Rights Reserved.
 =========================================================================================================
@@ -31,8 +31,7 @@ GO
 --2. CREATE PRIMARY KEY
 --■■■■■■■■■■■■■■
 ALTER TABLE [dbo].[edus_RefreshToken] ADD
-	CONSTRAINT [PK_edus_RefreshToken]
-	PRIMARY KEY CLUSTERED
+	CONSTRAINT [PK_edus_RefreshToken] PRIMARY KEY CLUSTERED
 	(
 		[refresh_token_id]
 	) ON [PRIMARY]

@@ -3,7 +3,7 @@ GO
 
 /*
 =========================================================================================================
-   Module      : UserRole (edus_UserRole.sql)
+   Module      : User Role (edus_UserRole.sql)
    -----------------------------------------------
    Copyright   : Copyright EDUS Co.,Ltd. 2026 All Rights Reserved.
 =========================================================================================================
@@ -26,7 +26,7 @@ GO
 --2. CREATE PRIMARY KEY
 --■■■■■■■■■■■■■■
 ALTER TABLE [dbo].[edus_UserRole] ADD
-	CONSTRAINT [PK_edus_UserRole] PRIMARY KEY  CLUSTERED
+	CONSTRAINT [PK_edus_UserRole] PRIMARY KEY CLUSTERED
 	(
 		[user_role_id]
 	) ON [PRIMARY]

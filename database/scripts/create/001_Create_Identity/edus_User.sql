@@ -46,7 +46,7 @@ GO
 --2. CREATE PRIMARY KEY
 --■■■■■■■■■■■■■■
 ALTER TABLE [dbo].[edus_User] ADD
-	CONSTRAINT [PK_edus_User] PRIMARY KEY  CLUSTERED
+	CONSTRAINT [PK_edus_User] PRIMARY KEY CLUSTERED
 	(
 		[user_id]
 	) ON [PRIMARY]
@@ -60,7 +60,7 @@ ALTER TABLE [dbo].[edus_User] ADD
 	UNIQUE
 	(
 		[username]
-	);
+	)
 GO
 
 ALTER TABLE [dbo].[edus_User] ADD
@@ -68,7 +68,7 @@ ALTER TABLE [dbo].[edus_User] ADD
 	UNIQUE
 	(
 		[email]
-	);
+	)
 GO
 
 --■■■■■■■■■■■■■■

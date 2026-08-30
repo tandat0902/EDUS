@@ -3,7 +3,7 @@ GO
 
 /*
 =========================================================================================================
-   Module      : UserRole (edus_PermissionGroup.sql)
+   Module      : Permission Group (edus_PermissionGroup.sql)
    -----------------------------------------------
    Copyright   : Copyright EDUS Co.,Ltd. 2026 All Rights Reserved.
 =========================================================================================================
@@ -24,8 +24,7 @@ GO
 --2. CREATE PRIMARY KEY
 --■■■■■■■■■■■■■■
 ALTER TABLE [dbo].[edus_PermissionGroup] ADD
-	CONSTRAINT [PK_edus_PermissionGroup]
-	PRIMARY KEY CLUSTERED
+	CONSTRAINT [PK_edus_PermissionGroup] PRIMARY KEY CLUSTERED
 	(
 		[permission_group_id]
 	) ON [PRIMARY]
